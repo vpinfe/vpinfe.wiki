@@ -1,0 +1,86 @@
+# Settings
+
+Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.  When a change alters what else on the page shows, only that part updates, and focus and what you have typed stay on the control you were using.
+
+Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings-Reference](Settings-Reference).
+
+![Settings with the groups listed on the left and a page open](images/settings-page.png)
+
+Most installs run on the defaults for **Network**, **Tools** and **Browser** and never open them.
+## When a change takes effect
+
+Most settings apply the moment you change them.  A few cannot, and a chip beside the setting says which wait for what:
+
+- **Restart needed** is for ports, addresses and the like.  It waits for VPinFE to restart.
+- **Reopen needed** is for the browser, the screens and the keys the frontend listens for.  It waits for the frontend windows to reopen.
+
+A bar over the page asks for the restart or the reopen.  The chip stays until the change has taken effect, and goes away if you change the setting back.  That chip is how you tell a setting that has not applied yet from one that did nothing.  A command, and a setting a table reads as it opens, take effect the next time a table starts and show neither chip nor bar, because the setting's label already says when it runs.
+
+A setting you have changed shows its default underneath, such as "Default: 8001".  A few, such as the recording ones, say **Community standard**, which means the default is the one the virtual pinball community usually uses.
+
+## VPinFE
+
+The install itself.
+
+| Page | What is on it |
+|---|---|
+| **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [Settings-This-Device](Settings-This-Device) also covers **Logging** and **Backups**. |
+| **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
+| **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
+| **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
+| **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already made.  A red mark on it means the folder cannot be written to.  See also [Backups](Backups). |
+| **Manager** | How the Manager looks here.  [Settings-Manager](Settings-Manager) |
+| **Commands** | Commands to run when VPinFE starts and when it exits.  [Settings-Commands](Settings-Commands) |
+| **Tools** | The programs VPinFE runs for a job.  [Settings-Tools](Settings-Tools) |
+
+## Hardware
+
+| Page | What is on it |
+|---|---|
+| **Displays** | Which screen each part of the frontend uses, set by dragging it to where it sits.  [Screens](Screens) |
+| **Input** | What each key or button does.  [Controls](Controls) |
+| **Output** | DOF, for the solenoids, shakers and lights a table drives.  [DOF-and-Real-DMD](DOF-and-Real-DMD) |
+| **Recording** | The length, frame rate, size and format **Record** uses.  [Filling-Media](Filling-Media) shows where it is used. |
+
+## Library
+
+| Page | What is on it |
+|---|---|
+| **Folders** | Where this device finds your games. |
+| **Media** | The **Kinds** you collect, and the playfield and wheel pictures you use. |
+| **Assets** | The kinds of supporting file you keep. |
+| **Checks** | What the library is checked for. |
+| **Automatic** | What VPinFE does without asking. |
+| **Discovery** | Where VPinFE looks online, and how often. |
+
+All six are on [Settings-Library](Settings-Library).  **Folders** is the same list that [Your-Game-Library](Your-Game-Library) walks through.
+
+## Frontend
+
+| Page | What is on it |
+|---|---|
+| **Presentation** | What the frontend shows on each screen. |
+| **Behaviors** | How the frontend moves and what it opens on. |
+| **Themes** | Which theme runs, and where it looks for more. |
+| **Commands** | Commands to run when any table starts or exits. |
+| **Browser** | The browser the frontend opens its windows in, and the flags it starts with. |
+
+**Presentation**, **Behaviors** and **Themes** are on [Settings-Frontend](Settings-Frontend).  The table commands are on [Settings-Commands](Settings-Commands) and **Browser** is on [Settings-Browser](Settings-Browser).  [The-Frontend](The-Frontend) shows what each setting changes on screen, and [Themes](Themes) covers installing a theme.
+
+## Extensions
+
+Each extension has a page of its own.  See [Extensions](Extensions).
+
+## Quick answers
+
+- To keep the Manager to this device, set **Reachable From** to This Device Only on **Network** and restart.
+- To stop the frontend asking before it quits, turn off **Ask Before Quitting or Powering Off** under **Frontend > Behaviors**.
+- To download media for new games in the background, turn on **Download Media for New Games** under **Library > Automatic**.
+- To stop hearing about a check you do not care about, turn it off under **Library > Checks**.
+
+## When something looks wrong
+
+- A change has not happened.  Look for **Restart needed** or **Reopen needed** beside it.
+- A setting or a whole group is missing.  The feature it belongs to is off, under **Features** on **This Device**.
+- A port is refused.  Another program has it, or another VPinFE setting does.  Choose a different number.
+- The frontend does not start after you changed **Browser**.  Check **Effective Options** for a flag you added, and remove it.
