@@ -10,6 +10,7 @@ Flipper and start buttons wired to a button board work the same way, because a b
 | Joystick-mode board, such as a Pinscape or a Zero Delay | A controller | Controller buttons |
 
 
+
 ![Settings > Hardware > Input with a row being changed](images/controls-input.png)
 
 These keys move around VPinFE.  The keys a table uses while you play it belong to Visual Pinball, and live on [Launchers](Launchers) under its **Input** page.
@@ -74,7 +75,7 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 
 ## From a mobile device
 
-[The-Remote](The-Remote) has a **Control** screen with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
+[The-Remote](The-Remote) has a **Wheel** tab with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
 
 ## Fixes by task
 

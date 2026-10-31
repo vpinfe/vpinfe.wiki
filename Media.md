@@ -73,14 +73,14 @@ Columns by view:
 
 | View | Name and Kind, then |
 |---|---|
-| **Have** | **Path**, **Source**, **Used by**, **Unused reason** |
-| **Missing** | **Unused reason** |
-| **Orphans** | **Path**, **Unused reason** |
-| **Unused** | **Path**, **Source**, **Used by**, **Unused reason** |
+| **Have** | **Path**, **Source**, **Used by**, **In Use** |
+| **Missing** | **In Use** |
+| **Orphans** | **Path**, **In Use** |
+| **Unused** | **Path**, **Source**, **Used by**, **In Use** |
 | **Sources** | **Path**, **Source**, **Used by**, **VPS Match**, sorted by **Source** and then **Name** |
 | **Everything** | Every column |
 
-**Have**, **Missing**, **Orphans** and **Unused** are the same list filtered on **Unused reason**.  **Missing** counts a game once for each kind it lacks, whatever its tables have, so a game with three tables does not triple the list.  An empty **Orphans** view is the good result.  **Sources** keeps only the files in use.
+**Have**, **Missing**, **Orphans** and **Unused** are the same list filtered on **In Use**.  **Missing** counts a game once for each kind it lacks, whatever its tables have, so a game with three tables does not triple the list.  An empty **Orphans** view is the good result.  **Sources** keeps only the files in use.
 
 A kind shows nothing at all when it is off under **Kinds**.
 
@@ -96,7 +96,7 @@ Hover a column header, or its name in the columns menu, for what it means.  The 
 | **Scope** | **Game** when every table of the game can use the file, **Table** when it is named for one table.  The filter offers both. |
 | **Kind** | Which kind of media the row is about.  A later page is named like Flyer, page 2.  The filter lists the kinds you collect. |
 | **Used by** | How many of the game's tables load the file.  0 means nothing loads it, and blank means there is no file to load. |
-| **Unused reason** | Blank while the file is the one used.  **Missing** is no file at all, **Orphan** is named for a table that is not here, and **Unused** is correct but outranked.  The filter offers those and **In use**. |
+| **In Use** | Says whether the file is the one used.  It reads **In Use** while it is, **Missing** where there is no file at all, **Orphan** where the file is named for a table that is not here, and **Unused** where it is correct but outranked.  The filter offers each of those. |
 | **Path** | Where the file sits, relative to the game folder. |
 | **Covered by** | What shows for the kind while there is no file of its own: another kind, such as the wheel, or a named set. |
 
@@ -155,7 +155,7 @@ The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons
 | **Download Missing Media...** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling-Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
 | **Record Media...** | Captures the kind from the running game, where that kind can be recorded.  [Filling-Media](Filling-Media) covers it. |
 | **Match to VPS...** | Ties the file to its Virtual Pinball Spreadsheet file, so a later update can tell which one it is.  Gray until the game itself is matched, and the hint says to match the game first. |
-| [**Turn**](#turn) | Offered on pictures and videos.  See below. |
+| [**Rotate**](#rotate) | Offered on pictures and videos.  See below. |
 | **Move to a Table** or **Choose Tables...** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
 | **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |
 | [**Remove**](#remove) | Deletes the file after asking.  See below. |
@@ -180,20 +180,20 @@ A table the game folder is named for is in the list, with a box you cannot chang
 
 When it is done a notice says what moved, such as "Moved the flyer to" and the table, and carries **Undo**.  **Undo** puts every file back where it was.  Several files of one game at once, selected on this page, open one dialog titled for the number of files.  Files from two games cannot have their tables chosen together, and two table files of one kind cannot go to the game together.  The button is gray and says so.
 
-### Turn
+### Rotate
 
-Turn is for cab pictures that arrive on their side.  Filter **Kind** to the cab, check them and choose **Turn**, and keep the copies the first time.
+Rotate is for cab pictures that arrive on their side.  Filter **Kind** to the cab, check them and choose **Rotate**, and keep the copies the first time.
 
-**Turn** has **Left**, **Right** and **Around**, which are a quarter turn left, a quarter turn right, and a half turn.  It asks how many files you are turning and warns that videos are encoded again, which can cost a little quality.  A notice names the rows that hold nothing to turn, which are left out.  There are two answers:
+**Rotate** has **Counter-Clockwise 90°**, **Clockwise 90°** and **180°**.  It asks how many files you are rotating and warns that videos are encoded again, which can cost a little quality.  A notice names the rows that hold nothing to turn, which are left out.  There are two answers:
 
-- **Turn and Keep Copies** is the default, and keeps the original of each file.
-- **Turn Without Copies** replaces it.
+- **Rotate and Keep Copies** is the default, and keeps the original of each file.
+- **Rotate Without Copies** replaces it.
 
-When it ends, the Manager says how many files were turned and why any were skipped.  If nothing selected can turn, it asks you to select pictures or videos.  A file is skipped for one of these reasons:
+When it ends, the Manager says how many files were rotated and why any were skipped.  If nothing selected can be rotated, it asks you to select pictures or videos.  A file is skipped for one of these reasons:
 
-- It is an animated picture, which cannot be turned.
-- FFmpeg is not available, or could not turn the video, or took too long.  The Manager gives FFmpeg's reason.
-- The file changed while it was being turned, so it was left as it was.
+- It is an animated picture, which cannot be rotated.
+- FFmpeg is not available, or could not rotate the video, or took too long.  The Manager gives FFmpeg's reason.
+- The file changed while it was being rotated, so it was left as it was.
 - The file is not there, or is not part of the game's media.
 - It is not a picture or a video.
 
@@ -212,13 +212,13 @@ With several rows it asks about all of them and says tables that used them go to
 
 A game's **Media** section on [Games](Games) shows the game's media as tiles.  The heading counts what the game has out of what it could have, and how many of those are borrowed from a stand-in.
 
-- The tiles are laid out like the machine: the topper at the top, then the backglass, the score display, the DMDs, the playfield, then the playfield for a full-screen table and the cab.  A still and its video share a row.  Audio and the other kinds that are not a screen come after a rule.
-- A tile shows the picture, or plays the video when you hover it.  Audio and the rule sheet show a symbol instead.
+- The tiles are laid out like the machine, two to a row and centered: the topper at the top, then the backglass, the score display, the DMDs, the playfield, then the playfield for a full-screen table.  A still and its video share a row.  Each tile keeps its own shape inside a box about 240 by 120, so a strip stays a strip.  The wheel, the cab, Table Audio and the other kinds that are not a screen come after a rule.
+- A tile shows the picture, or plays the video when you hover it.  Table Audio, Launch Audio and the rule sheet show a symbol instead, and the two audio tiles are small squares.
 - A dashed tile is empty.  A tile with a small cloud on it is empty and the spreadsheet holds a file for it.  The hover counts them.
 - A tile with a mark in its corner says whose it is.  The mark is left off the ordinary case, **This game**, so only the exceptions show.
 - A small dot on a tile means a table in the game uses something other than what the game shows.  The hover says how many.
 - A tile with several pages says how many.
-- **Won't play** marks a file one of your devices cannot play.
+- **Won't play** marks a file that a device using this library's media cannot play.  The hover names the codec and each device, and says when a device last reported.  A device that is only paired, or that plays another library, is not counted.
 - Hover a tile for its filename and whose it is.  Click it to open the same panel as on this page.  The enlarge button opens the picture or video larger.
 
 A kind you switched off is not shown at all.
