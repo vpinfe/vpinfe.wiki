@@ -21,7 +21,12 @@ These settings choose what the frontend shows on each screen.  A theme may not o
   - It does not rotate anything: the picture is turned by **Playfield Media Rotation**, and the screen's own orientation is set on **Displays** ([Screens](Screens)).
   - [Setup](Setup) asks how you play and sets this switch for you.
 - **Playfield Media Rotation** turns playfield media so it fills the screen: **Auto**, **0°**, **90°**, **180°** or **270°**.  **Auto** turns the picture by 0 or 90 degrees to suit the way the playfield screen is oriented.  The other four are fixed turns, for media recorded the other way up.
-- **Playfield Media Priority**, **Backglass Media Priority** and **Score View Media Priority** each choose **Video** or **Image** for that screen.  The default is **Video**.  Choose **Image** on a device that struggles to play video, and it will show the picture instead.
+- **Playfield Media Priority**, **Backglass Media Priority** and **Score View Media Priority** each choose **Video** or **Image** for that screen.  The default is **Video**.  Choose **Image** on a device that struggles to play video, and it will show the image instead.
+- **Score View Shows** chooses what the score view window plays on this device: **Score View**, the default, **Full DMD**, **Real DMD** or **Nothing**.
+  - **Full DMD** plays the Full DMD file and falls back to the Score View file.
+  - **Real DMD** plays only Real DMD files, by **Real DMD Media Priority**, and never falls back to an image.
+  - **Nothing** plays no score view media and leaves the files as they are.
+  - It changes what plays and no file.  [Media](Media#the-kinds) describes the kinds.
 - **Real DMD Media Priority** chooses **Color** or **Standard** media for the Real DMD.  The default is **Color**.  If the game has only the other kind, that is used.
 
 ## Behaviors
@@ -33,7 +38,8 @@ The settings are in six groups.
 - **Page By** is what a page jump moves by.  Paging wraps around from the end to the start, and a collection can set its own paging.
   - **Letter, Year or Rating**: a page jump goes to the next letter, year or rating, whichever the list is sorted by.
   - **Number of Games**: a page jump moves **Games per Page** games whatever the sort.
-- **Games per Page** is how many games a **Number of Games** jump moves.  The default is 10.
+- **Games per Page** is how many games a **Number of Games** jump moves.  The default is 10.  Under **Every Table** it counts tables.
+- **Tables in the Frontend** is whether the frontend shows a game with several tables once, or lists each table.  The default is **One per Game**, each game once with its default table.  **Every Table** lists each table on its own, with its own media.  A theme that does not ask for VPinFE 3.0 or newer shows each game once either way, and the setting applies the next time the frontend's windows open.  [Several Tables of One Game](Several-Tables-of-One-Game) covers it.
 
 ### Startup
 
