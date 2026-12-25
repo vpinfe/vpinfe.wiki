@@ -28,6 +28,8 @@ These settings choose what the frontend shows on each screen.  A theme may not o
   - **Nothing** plays no score view media and leaves the files as they are.
   - It changes what plays and no file.  [Media](Media#the-kinds) describes the kinds.
 - **Real DMD Media Priority** chooses **Color** or **Standard** media for the Real DMD.  The default is **Color**.  If the game has only the other kind, that is used.
+- **Other Screens While Choosing Collections** chooses what the topper, backglass and score view show while the collections are up: **The Theme's Backgrounds**, the default, **The Selected Game, Dimmed**, **The Selected Game** or **Black Screen**.  The playfield is the theme's own page and follows neither this nor the next setting.  A theme that draws its own screens, or one made before VPinFE 3.0, is left alone.
+- **When the Theme Has No Background** is what a screen shows when the first setting says **The Theme's Backgrounds** and the theme has none for it: **The Selected Game, Dimmed**, the default, **The Selected Game** or **Black Screen**.
 
 ## Behaviors
 
@@ -43,7 +45,7 @@ The settings are in six groups.
 
 ### Startup
 
-- **Open On** is the collection shown first.  Its choices are **Last Collection**, **All Games** and each collection by name.  It takes effect after VPinFE restarts.
+- **Open On** is the collection shown first.  Its choices are **Last Collection**, **Collections**, **All Games** and each collection by name.  **Collections** starts the frontend on the list of collections.  It takes effect after VPinFE restarts.
 - **Select the Last Table Played** reopens on the table you last launched.  It is on by default, and it takes effect when the windows reopen.  Each device remembers its own.
 - **Splash Screen** plays the VPinFE intro while the theme loads.  It is off by default and takes effect when the windows reopen.
 
@@ -72,7 +74,7 @@ With nobody playing, the wheel moves on its own, and the first button press only
 These settings shape the moment between choosing a table and seeing it.
 
 - **Loading Screen** chooses what the frontend shows while a table starts.  The choices are **The Table's Loading Video**, **The Table's Loading Image**, **The Table's Playfield Image**, **The Theme's Loading Video**, **The Theme's Loading Image**, **A Video You Choose**, **An Image You Choose**, **Spinner** and **Off**.  The default is **The Table's Loading Video**.
-  - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.
+  - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.  On a portrait playfield the table's playfield picture turns to fill the screen, the way a theme turns it.  A table's own loading video and picture, and files you added, are shown as they were made.
   - **When the Table Has No Loading Video** is what a table without one shows instead.  The default is **The Table's Loading Image**.  A table with neither shows its playfield picture, and then the spinner.  The page says which on the line under the setting.
   - A theme can draw its own loading screen.  The page then says so, and these settings do not apply to it.
 - **When the Loading Video Ends** is **Stop on the Last Frame** or **Repeat**.  The default is **Stop on the Last Frame**.
@@ -108,7 +110,7 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 | **Not a theme** | The address answers but is no theme or list, or its manifest is missing fields. |
 | **Some unreadable** | A list was read but some of its entries could not be. |
 | **Needs a newer VPinFE** | Every release needs a newer VPinFE than this one. |
-| **Not used** | The same source is also added above it, and that one is used. |
+| **Not Used** | The same source is also added above it, and that one is used. |
 
 ### Add Source
 

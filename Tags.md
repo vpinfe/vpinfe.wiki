@@ -1,6 +1,6 @@
 # Tags
 
-A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.  **Tags** is under **Library** in the left menu of the [Manager](The-Manager).
+A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.  **Tags** is the second tab of **Collections & Tags**, under **Library** in the left menu of the [Manager](The-Manager).
 
 You tag a game from the **Yours** group of the **Game** section of its panel on [Games](Games), or a table from [Tables](Tables).  A smart collection can match on tags with the **Tags** rule, and [Collections](Collections) covers it.  A tag is a label on a game, and a collection is a list you browse.
 
@@ -18,16 +18,16 @@ The **Two Spellings** view shows the same pairs side by side in the list.  Tags 
 
 ## The page
 
-Until you choose a row the panel says "Select a tag".  With no tags at all, the list says "No tags yet. Tag a game under Yours in its Game section, or use New tag."
+Until you choose a row the panel says "Select a tag".  With no tags at all, the list says "No tags yet"
 
 ### The bar
 
 - **View** picks which rows the list shows.
-- The button beside it is the columns menu.  It saves a view of your own, hides and shows columns, and sets how the picture beside each name looks, as [Grids and Panels](Grids-and-Panels) describes.
+- **Columns** hides and shows columns.  When you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, as [Grids and Panels](Grids-and-Panels) describes.
 - **Search tags** narrows any view as you type, across the columns that are showing.
 - The line under the bar gives the view's description and the count.  The count shows how many tags are showing, or how many are selected.
 - The menu beside the count, "Actions for the selected tags", appears once rows are checked and acts on all of them.  Its last entry is **Clear Selection**.
-- **New tag…** is at the end of the bar.
+- **New Tag…** is at the end of the bar.
 
 ### The views
 
@@ -54,7 +54,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 
 ## Adding a tag
 
-**New tag…** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
+**New Tag…** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
 
 A tag written down this way has 0 **Games** and is in **Unused** until a game gets it.  Writing the words down first is a good way to settle on a vocabulary before you start tagging, because the picker on a game offers the words that exist.
 

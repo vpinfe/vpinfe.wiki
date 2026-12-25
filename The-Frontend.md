@@ -11,11 +11,11 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 - **Previous** and **Next** move one game along the wheel.  Keep one down and the wheel keeps going, and while it travels it shows the letter, year or rating it is passing, whichever the wheel is sorted by, and its place in the list, such as "12 of 340".  A theme can restyle that marker or turn it off.
 - **Page Previous** and **Page Next** jump.  **Behaviors** under **Frontend** in Settings decides how far, with **Page By** and **Games per Page**.
 - **Select** starts the game on the wheel.
-- **Back** closes a menu, and **Quit** closes VPinFE.
+- **Back** closes a menu.  On the wheel, a tap of **Back** opens your collections: **All Games** first, then the others in the order you set.  **Select** goes into one, and **Back** returns to where you were.  The topper, backglass and score view show the theme's backgrounds for the collections while they are up, or dim the selected game, depending on **Other Screens While Choosing Collections** under [Settings > Frontend > Presentation](Settings-Frontend#presentation).  **Quit** closes VPinFE, and so does holding **Back**.
 
 **Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  Some orders have no letters, years or ratings to jump between: Date Added, Last Played, Play Count, Play Time and a collection's own order.  On those the wheel moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
 
-**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
+**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, **Collections** to start on the list of collections, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
 
 ## Starting a game
 
@@ -42,7 +42,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 ## The Main Menu
 
-**Menu** opens it over the wheel.  **Back** closes it.
+**Menu** opens it over the wheel.  **Back** closes it.  VPinFE draws the main menu, the collection menu, the tutorial and the sign-in card itself, in one look in every theme: framed and large on a cabinet, a plain card on a mobile device.  A theme can restyle them, and **Menu Look** on [Themes](Themes) switches that off.  **Quit** and **Shutdown** ask inside the menu, and the question you get from holding **Back** looks the same.
 
 | Item | What it does |
 |---|---|
@@ -87,7 +87,7 @@ If the same choices are already a collection, the menu says "Already saved as" a
 
 ## The tutorial
 
-**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE loads the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
+**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE loads the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  The tutorial opens as a full page that the buttons and the wheel scroll.  When the page cannot be reached, the menu shows a plain page saying so instead.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
 
 ## When the library is not there yet
 

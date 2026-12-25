@@ -4,7 +4,7 @@ Collections are how you get a Williams list or a kids' list onto the wheel, the 
 
 A _collection_ is a named group of games that the frontend offers as a list to browse.  **Collections** is where you make one, from the games of one maker, the ones your family likes or the ones you have not tried yet.
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
+It is the first tab of **Collections & Tags**, under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
 
 ![the Collections page with a smart collection open on its Games section](images/collections-page.png)
 
@@ -25,7 +25,7 @@ The choice is not final.  **Convert to Hand-Picked** freezes a smart collection 
 
 The grid has a row for each collection.  **Search collections** filters as you type, and the plus button makes a collection.  The checkbox on a row selects it, so one action reaches several.
 
-**All Games** is the first row and is always there.  It is the whole library, marked with a home icon when the frontend opens on it.  It has no checkbox or menu and cannot be moved.  Its panel holds only **Open On**, where **Use All Games** puts the frontend's opening collection back.
+**All Games** is the first row and is always there.  It is the whole library, marked with a home icon when the frontend opens on it.  It has no checkbox, and it cannot be renamed or deleted, and it has no rules or hand-picked games.  Like the others it has a **Description**, **Show in Menu**, **Open On**, **Page By** and a **Wheel** picture, and it can be moved in the order of collections.
 
 | View | What it shows | Columns |
 |---|---|---|
@@ -74,10 +74,10 @@ Select a collection to open it in the panel.  The header names it and says wheth
 **This Collection** holds the **Name** and a **Description**.  The part headed _In the frontend_ holds what the frontend does with it:
 
 - **Show in Menu** puts it in the frontend's list of collections.  Off keeps it out of that menu, and the collection still exists.
-- **Open On** says whether the frontend opens on this collection.  **Use This Collection** makes this one the opening collection and **Use All Games** restores the default.  The same setting is in Settings, where it can also be **Last Collection**, and a change takes effect when VPinFE restarts.
+- **Open On** says whether the frontend opens on this collection.  **Use This Collection** makes this one the opening collection and **Use All Games** restores the default.  The same setting is in Settings, where it can also be **Collections** or **Last Collection**, and a change takes effect when VPinFE restarts.
 - **Page By** overrides the paging setting for this collection only.  It follows the setting until you choose.  **Letter, Year or Rating** jumps to the next letter, year or rating, and **Number of Games** moves by **Games per Page**.
 
-**Wheel** is the picture the frontend shows when it offers the collection.  With none of its own, it is made from the wheels of the games in it and says **From its games**.  **Add** puts a picture of your own in its place.
+**Wheel** is the picture the frontend shows when it offers the collection.  With none of its own, the Manager shows one made from the wheels of the games in it and says **From its games**, and the frontend writes the collection's name instead.  **All Games** has no picture until you add one.  **Add** puts a picture of your own in its place.
 
 ### Games
 
@@ -127,7 +127,7 @@ A hand-picked collection says it has no rules and holds only the games you add, 
 Under the order bar are the collection's games, each with its picture, name, maker and year, and the table it plays with its version and author.
 
 - A game that is not in the library any more shows **Missing**, and one whose table is hidden shows **Hidden**, because the frontend leaves both out.
-- Once a collection holds more than eight games, a **Find in this collection** box filters the list as you type.
+- Once a collection holds more than eight games, a **Search this collection** box filters the list as you type.
 - A hand-picked collection with two or more games can be arranged by dragging the handle on each row, or by pressing Space on it and using the arrow keys.  **Custom Order** has to be the order in use, and the handle is not shown while a find is filtering the list.
 - **Remove from this collection** is at the end of a row.  On a smart collection it records the game as removed, so its rule does not find it again, and the game moves to **Manually removed**.  **Restore** there returns it.
 - The line with the table is also a menu, **Which Table Plays**.  A game follows **The game's default** table unless you pick _Lock to_ one of its tables, which then stays when the game's default changes and shows **Locked**.

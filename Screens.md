@@ -29,7 +29,7 @@ VPinFE shows the change when its windows reopen, and Visual Pinball uses it from
 
 ## The picture
 
-What you see follows **Cabinet Mode**.  With it on, the picture is the cabinet: four boxes stand for the parts, from the top **Topper**, **Backglass**, **Score View** and **Playfield**.  Beside them is a list of the screens this device has, each with its number, its model name if it reports one, and its size.  Each screen says which part uses it, or **Not used**.  The hint reads "Drag each screen to its place in your cabinet, or click a part to pick one".
+What you see follows **Cabinet Mode**.  With it on, the picture is the cabinet: four boxes stand for the parts, from the top **Topper**, **Backglass**, **Score View** and **Playfield**.  Beside them is a list of the screens this device has, each with its number, its model name if it reports one, and its size.  Each screen says which part uses it, or **Not Used**.  The hint reads "Drag each screen to its place in your cabinet, or click a part to pick one".
 
 To put a screen on a part, drag the screen from the list onto the part, or click the part and pick from the list.  The menu names each screen with a small drawing of its shape.  A part with **No screen** gets no window, so with no topper, leave **Topper** as it is.  The small cross in a part's box takes its screen away again.
 
@@ -40,13 +40,13 @@ To put a screen on a part, drag the screen from the list onto the part, or click
 | **Score View** | The DMD, or the screen the score shows on |
 | **Topper** | The game's topper picture or video.  VPinFE opens a window for it only where it has a screen, and shows it unless the theme shows its own |
 
-With **Cabinet Mode** off, the picture is the desk.  The screens are drawn as your system arranges them, each in its own shape, with its number and the part it shows, or **Not used**.  The hint reads "Drag each part onto a screen, or click a screen to pick its part".  Click a screen and pick its part from its menu, drag a part from the list beside the picture onto a screen, or click a part's row and pick a screen.
+With **Cabinet Mode** off, the picture is the desk.  The screens are drawn as your system arranges them, each in its own shape, with its number and the part it shows, or **Not Used**.  The hint reads "Drag each part onto a screen".  Click a screen and pick its part from its menu, drag a part from the list beside the picture onto a screen, or click a part's row and pick a screen.
 
 A screen is on one part and a part holds one screen.  Put a screen on a part that already has one and the two swap: the part you took it from gets the one you displaced.  If the backglass and score view are the wrong way round, drag one onto the other.
 
 ### Which screen is which
 
-Screens are numbered the way a person counts them, from 1.  The numbers are the device's order, which is not always where the screens are on the cabinet or the desk.  **Identify Screens** puts each screen's number on that screen for a few seconds, with the part it shows under it, or **Not used**, and it settles which screen is which when two look alike.  The button reads **Showing** while it is up.
+Screens are numbered the way a person counts them, from 1.  The numbers are the device's order, which is not always where the screens are on the cabinet or the desk.  **Identify Screens** puts each screen's number on that screen for a few seconds, with the part it shows under it, or **Not Used**, and it settles which screen is which when two look alike.  The button reads **Showing** while it is up.
 
 ### My screen is sideways
 
@@ -69,7 +69,7 @@ The turn sets **Rotation** and **Mounting** for you.  Everything VPinFE itself d
 
 ## A window's place
 
-**Backglass** and **Score View** each have a **Window Override**: the position and size as `x,y,width,height`.  Empty means no override, and the window fills its screen.  Use it when the picture should fill only part of a screen, such as a DMD in a corner of a larger display.  It takes effect when the windows reopen.
+**Backglass** and **Score View** each have **Theme Window Bounds**: the window's position and size as **Left**, **Top**, **Width** and **Height**.  Empty means the theme measures the window itself.  Use it on a high-DPI screen when a theme draws the picture at the wrong size.  It tells the theme and does not move or resize the window, which always fills its screen.  Nothing is saved until all four boxes are filled or all are cleared, and **Width** and **Height** must be 1 or more.  It takes effect when the windows reopen.
 
 ## Visual Pinball's screens
 
@@ -116,7 +116,6 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 | Swap the backglass and the score view | Drag one onto the other. |
 | Use a screen for something else | Drag it onto the part.  The one that was there swaps to where it came from. |
 | Take a topper out of use | Click its box and pick **No screen**. |
-| Put the DMD in a corner of a screen | Set **Score View** to that screen and give it a **Window Override**. |
 | Match Visual Pinball to VPinFE | Press **Match VPinFE** under **Visual Pinball is using other screens** on VPinFE's Displays page, or on the launcher's own **Displays** page. |
 
 ## When a screen is wrong

@@ -146,8 +146,8 @@ At the VPinFE device nothing asks for a code.  Open the Manager there, then swit
 Check in this order.
 
 1. Clear the search and the filters.  The count above the grid says how many games there are.
-2. Press **Reload from Disk** on [Games](Games).  A game you copied in yourself is not seen until the library is read again.
-3. Check the library folders under **Settings > Library > Folders**.  A folder that shows **Not connected** or **Not answering** is a drive or a share that dropped, and its games return when it does.
+2. Press **Reload** on [Games](Games).  A game you copied in yourself is not seen until the library is read again.
+3. Check the library folders under **Settings > Library > Folders**.  A folder that shows **Not connected** or **Not answering** is a drive or a share that dropped, and its games return when it does.  A folder that shows **No permission** is one macOS has not let VPinFE read.  The line over the page has **Open Privacy & Security**, and **Try Again** checks the folders once you have allowed it.
 4. A game folder whose name begins with a dot is not read.  Rename it.
 5. If a folder you meant to add is not in the folder picker, check **Show hidden**.  A folder whose name begins with a dot is left out until you do, and the picker never shows folders that hold passwords, keys or browser profiles.  It says so beside the check box.
 
@@ -482,7 +482,7 @@ On the Metrics page, "Could not read this device" means VPinFE could not ask the
 **Logs** under **System** holds one file for each run, and the current one is called **VPinFE**.  A run that writes 2 MB sets its file aside and starts another, and VPinFE keeps the current file and the three before it.
 
 1. Pick **VPinFE**, and choose **Digest** with **Warning** or **Error** under **All levels**.  The worst and most frequent problems are at the top.
-2. Switch to **Stream** and type part of a row's first line into **Find** to see the whole record with its traceback.
+2. Switch to **Stream** and type part of a row's first line into **Search this log** to see the whole record with its traceback.
 3. If the problem happened before the last restart, pick **VPinFE previous**.
 4. If the page is empty or an error is missing, check **Log Verbosity** under **Settings > VPinFE > Logging**.  A higher level writes fewer records, and the page shows only the last 512 KB, so **Download** the file.
 5. For a table that did not start, pick **Visual Pinball** and read the end of the file.

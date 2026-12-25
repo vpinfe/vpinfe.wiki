@@ -1,6 +1,6 @@
 # Assets
 
-**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when an unexpected file appears in a game folder, or when you want to change the script a table runs.  It is under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
+**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when an unexpected file appears in a game folder, or when you want to change the script a table runs.  It is the **Assets** tab of **Media & Assets**, under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
 
 ![the Assets page on the Have view with a backglass open in the panel](images/assets-page.png)
 
@@ -34,11 +34,11 @@ The other five belong to the folder as a whole and have no name to match, so a r
 
 Folder kinds can be added, replaced and removed.  A **PUP Pack** or **Music** added as a folder keeps it, as `pupvideos/<name>` or `music/<name>`.  Files that arrive without a folder take the name the table's script gives, and are refused where it gives none or several.  The text files that open in the editor are a **Table INI**, a **Table Script**, a **Point of View**, a **Score View Layout** and a **Nixie Layout**.
 
-A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.
+A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add…** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.
 
-A ROM's card lists the tables that read it under **Details**, directly or as the parent set a clone names, and a quiet **Unused** chip marks one that no table reads.  **Add** takes several files at once, **Replace** keeps the new file's own name, because that is how a table finds its ROM, and **Remove** asks first when a table still reads the file.
+A ROM's card lists the tables that read it under **Details**, directly or as the parent set a clone names, and a quiet **Unused** chip marks one that no table reads.  **Add…** takes several files at once, **Replace…** keeps the new file's own name, because that is how a table finds its ROM, and **Remove** asks first when a table still reads the file.
 
-A ROM a table wants and the folder lacks stays under **This Table** as **Not Installed**, with **Add**, and reads **Unknown** where VPinFE could not check.  Files in the folder that are not zips are not listed.
+A ROM a table wants and the folder lacks stays under **This Table** as **Not Installed**, with **Add…**, and reads **Unknown** where VPinFE could not check.  Files in the folder that are not zips are not listed.
 
 Supporting files of other kinds, such as a table patch or the author's notes, belong to a game and not to this list.  A game's own panel in [Games](Games) shows them, and the **Assets** view of the Games grid has a column for each folder kind, checked where a game has one.  Here is what each of those is:
 
@@ -54,7 +54,7 @@ Supporting files of other kinds, such as a table patch or the author's notes, be
 
 ## Finding what is wrong
 
-**View** picks the rows and the columns, and the line under it carries the view's own description.  The page opens on **Have**.  The columns button beside **View** hides and shows columns, saves a view of your own and sets how the picture beside each name looks, exactly as [Grids and Panels](Grids-and-Panels) describes.  **Search assets** narrows any view as you type, across every column.
+**View** picks the rows and the columns, and the line under it carries the view's own description.  The page opens on **Have**.  **Columns**, on the right, hides and shows columns, and when you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, as [Grids and Panels](Grids-and-Panels) describes.  **Search assets** narrows any view as you type, across every column.
 
 | You want | View | What it shows |
 |---|---|---|
@@ -104,7 +104,7 @@ A row you expected can be missing because its kind is switched off under **Setti
 
 ## One file
 
-Select a row and the panel shows the file.  Use the arrows at the top to move to the previous or next row, and the enlarge button to give the panel the whole page.  A row with no file says there is no file of that kind for the game, or for the table when you came from a table.
+Select a row and the panel shows the file.  Use the arrows at the top to move to the previous or next row, and the enlarge button to give the panel the whole page.  The file's card has back and next buttons to step through the game's files.  A row with no file says there is no file of that kind for the game, or for the table when you came from a table.
 
 - The file's name, with a copy button for its full path.  Hover for the path on disk.
 - A line under it with the file's format, its size and when it changed, such as "DIRECTB2S · 60.8 MB · 22 Jul 2026".  For a folder it says how many files are in it.
@@ -115,8 +115,8 @@ Select a row and the panel shows the file.  Use the arrows at the top to move to
 
 ### Add, Replace, Remove and Delete
 
-- **Add** appears on a row with no file and **Replace** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
-- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.
+- **Add…** appears on a row with no file and **Replace…** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
+- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.  On a ROM, it also says how many other games will not start without it.
 - **Delete** replaces **Remove** on a table's own script.  The table reverts to the script inside its `.vpx`, and a patch or edit that file held is deleted with it.  The notice says the table runs its own script.  This is the way to restore a table's script to how the author made it.
 
 A file nothing reads, an orphan or an unused one, can be removed and cannot be replaced, since there is nothing in its place to put a file into.
@@ -126,14 +126,16 @@ A file nothing reads, an orphan or an unused one, can be removed and cannot be r
 A backglass, a table INI or a Score View Layout is the game's when it is named for the folder and one table's when it is named for that table.  The move buttons change which, without renaming anything yourself.
 
 - **Move to Game** is on a file named for one table.  It becomes the game's, so every table without a file of its own uses it.  Where the game already had one of that kind, the new one takes its place and the old is kept in [Backups](Backups).
-- **Choose Tables…** is on a file the game shares.  It asks which tables are to have the file, and each table's line says what it ends with.  **Move to a Table** is the same button where the game has just one table to choose, and it moves the file at once.
+- **Choose Tables…** is on a file the game shares.  It asks which tables are to have the file, and each table's line says what it ends with.  **Move to a Table…** is the same button where the game has just one table to choose, and it moves the file at once.
 - Both end in a notice with **Undo**.
 
 A **Table Script** and a **Point of View** have no **Move to Game**.  **Choose Tables…** on one named for the folder gives it to the tables you choose.  [Media](Media) describes the dialog in full, and it is the same for assets.
 
 ### A B2S Pro backglass
 
-A **B2S Pro Backglass** sits beside a **Backglass**, and a game can hold either or both.  Its panel shows the facts a backglass file's does, and **Replace** and **Remove** work as they do there.  A game with either file counts as having a backglass, in the **B2S** column and in its **Missing** state.  The DMD box is edited only in a `.directb2s`.  **Games With No Backglass** on [Settings Library](Settings-Library#checks) looks for the backglass picture, so a game with only a `.b2spro` stays on that check until it has one, and **Download Media** or the **Backglass Asset** tab can make it.  VPinFE keeps and lists the file, and whether a program plays it is up to that program.
+A **B2S Pro Backglass** sits beside a **Backglass**, and a game can hold either or both.  Its panel shows the facts a backglass file's does, and **Replace…** and **Remove** work as they do there.  A game with either file counts as having a backglass, in the **B2S** column and in its **Missing** state.  The DMD box is edited only in a `.directb2s`.  **Games With No Backglass** on [Settings Library](Settings-Library#checks) looks for the backglass picture, so a game with only a `.b2spro` stays on that check until it has one, and **Download Media** or the **Backglass Asset** tab can make it.  VPinFE keeps and lists the file, and whether a program plays it is up to that program.
+
+A B2S Pro backglass keeps where its screens sit in a `.B2SPro.displays.xml` beside it.  That file goes with the backglass: it is renamed with it, replaced and undone with it, and deleted with it.
 
 A file in the game's **Media** takes its picture from either file, as [Media](Media) describes.
 
@@ -168,7 +170,7 @@ Check rows and the menu "Actions for the selected files" acts on all of them.  R
 | **Add…**, **Replace…** or **Add or Replace…** | Opens one dialog for each file, one after another, with the position "{index} of {total}", **Skip** and **Stop**.  The name is **Add or Replace…** when the selection holds both. |
 | **Match to VPS…** | Opens a dialog for each file of a matched game, one after another, with the position "{index} of {total}", **Skip** and **Stop**.  The dialog is titled with the game, such as Match "Bad Cats" to a File on VPS, and names your file under it.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until one of the files belongs to a matched game, and the hint says to match the game first.  Files of a game that is not matched are left out, and so are kinds VPS lists no files for, such as a **Table INI**. |
 | **Remove** | Asks once, "Remove {count} files?", lists the first few by name and says tables that used them go to the next file they can find, or without one.  A row with no file is left out. |
-| **Move to a Table**, **Choose Tables…** or **Move to Game** | On the files of one game.  Several files of a game open one dialog, and files of two games are not moved together. |
+| **Move to a Table…**, **Choose Tables…** or **Move to Game** | On the files of one game.  Several files of a game open one dialog, and files of two games are not moved together. |
 | **Delete** | On the table scripts in the selection.  Asks "Delete the scripts beside {count} tables?" and then says the tables run their own scripts.  On a selection where no table has a script of its own it says there is nothing to remove at this level. |
 
 A row of a kind without these actions has no menu.

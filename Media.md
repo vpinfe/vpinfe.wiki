@@ -7,7 +7,7 @@ Media is every picture, video and sound a game shows or plays in the frontend.  
 - Where a backglass, the picture behind the playfield, came from
 - Which games still need a playfield video
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling Media](Filling-Media) covers adding more of it.
+It is the first tab of **Media & Assets**, under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling Media](Filling-Media) covers adding more of it.
 
 | You want to... | Go to |
 |---|---|
@@ -98,7 +98,7 @@ A line under a file's name says the same in a sentence, such as that only this t
 
 ## Finding things
 
-**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and the columns button beside **View** shows, hides and saves arrangements as views of your own, which [Grids and Panels](Grids-and-Panels) describes.
+**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and **Columns** shows and hides columns.  When you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, which [Grids and Panels](Grids-and-Panels) describes.
 
 Pick the view that answers your question.
 
@@ -191,7 +191,7 @@ A kind with pages shows its pages as a strip once it has two.  Each page is a ca
 
 ## Changing files
 
-The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons that move a file between the game and its tables beside them, and the menu beside the arrows holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
+The panel's buttons are **Replace…**, **Record** and **Remove**, with the buttons that move a file between the game and its tables beside them, and the menu beside the header buttons holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
 
 | Action | What it does |
 |---|---|
@@ -199,9 +199,9 @@ The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons
 | **Download Missing Media…** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
 | **Record Media…** | Captures the kind from the running game, where that kind can be recorded.  [Filling Media](Filling-Media) covers it. |
 | **Match to VPS…** | Matches the file to its file on the Virtual Pinball Spreadsheet, so a later update can tell which one it is.  With several rows it goes through them one at a time, each numbered and titled with the game, with **Skip** and **Stop**.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until the game itself is matched, and the hint says to match the game first. |
-| **Change Kind…** | Files the media under another kind that holds the same sort of file, such as a Score View picture as a Full DMD one.  Choose **Move**, which renames the file for the new kind, or **Copy**, which makes a second file and leaves the first.  Where the game already has a file of the new kind, it asks once whether to **Replace It**, **Swap Them** or skip, and a replaced file goes to [Backups](Backups) first.  **Undo** puts everything back.  You can also drag a file to another kind's slot on the game's page. |
+| **Change Kind…** | Files the media under another kind that holds the same sort of file, such as a Score View picture as a Full DMD one. The dialog, **Change Kind for** and the file's name, shows the file and what the new kind already holds before anything moves.  **Move** stays gray until you pick a kind, and renames the file for it.  **Copy** makes a second file and leaves the first.  Where the game already has a file of the new kind, the dialog says so, and **Copy** or **Move** replaces it and keeps it in [Backups](Backups) first.  **Swap** takes the other file into the old kind and works only with **Move**.  A file at a shared default name, such as `wheel.png`, is filed under the game's own name.  **Undo** puts everything back.  You can also drag a file to another kind's slot on the game's page. |
 | [**Rotate**](#rotate) | Offered on pictures and videos.  See below. |
-| **Move to a Table** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
+| **Move to a Table…** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
 | **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |
 | [**Remove**](#remove) | Deletes the file after asking.  See below. |
 
@@ -224,7 +224,7 @@ A picture, video or sound belongs to the game or to one table by its name.  Thes
   - A table that already has a file of its own says _Replaces its own_ with its size and date, and that the old one is kept in Backups.
   - A table that would be left with none says _Will have no_ and the kind, in a warning color.
   - **Save** stays gray until the choice changes, and while the choice would leave no table with the file, which is what **Remove** is for.
-- **Move to a Table** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
+- **Move to a Table…** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
 
 A table the game folder is named for is in the list, with a box you cannot change, because it plays the game's file under its own name.  Where there is no table to choose, the button is gray and says why when you hover it.  While a table of the game is playing, a notice says so and nothing moves.
 
@@ -257,6 +257,8 @@ When it ends, the Manager says how many files were rotated and why any were skip
 - For a table's own file, the table reverts to the file named for the folder, where there is one.
 - Where something else will take over, the table shows that instead, and where nothing will, it has none.
 - For a loose file, nothing reads it now.
+
+A removed file is kept in [Backups](Backups), and the notice says "A copy is kept in Backups" with **Undo**.  **Undo** refuses to put a file back over one added since.
 
 With several rows it asks about all of them and says tables that used them go to the next file they can find, or without one, then lists the games and kinds.  Afterwards the Manager counts what it removed, or says there is nothing to remove at this level.  A failure gives the reason.
 

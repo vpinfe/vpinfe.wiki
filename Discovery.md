@@ -2,7 +2,7 @@
 
 You want to know whether a game you have heard about is in your library, and which files you hold for it and which you are missing.  Discovery lists every game the Virtual Pinball Spreadsheet (VPS) knows, and every release of every file kind it lists, and sets your library against them.
 
-It is in the left menu after **Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
+It is in the left menu after **Collections & Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
 
 | You want to... | Go to |
 |---|---|
@@ -25,7 +25,7 @@ Home is the tab Discovery opens on.  Each shelf on it answers one question about
 
 | Shelf | The question | A tile | **See All** |
 |---|---|---|---|
-| **Updates for Your Games** | Which of my games has a newer version of something I hold? | The game, with a line for each later version, such as a table going from one version to another.  After two lines it says how many more.  Opens the game's pane, or [Games](Games) for a game matched to no VPS entry. | [Games](Games), on the games with an update |
+| **Updates for Your Games** | Which of my games has a newer version of something I hold? | The game, with a line for each later version, such as a table going from one version to another.  After two lines it says how many more.  Opens the game's pane, or [Games](Games) for a game matched to no VPS entry.  A game with newer media files names the source in bold and has **Update**, and **Update All** above the tiles takes every game's, with one **Undo** in [Jobs](Jobs).  A source that says nearly all its files changed at once shows a warning row, and **Update All** asks first. | [Games](Games), on the games with an update |
 | [**New on VPS**](#new-on-vps) | What did VPS add lately? | One release: its kind, the game, who made it and how long ago, and its version.  **Mod** marks a mod and **Have**, beside the name, a release you hold.  Opens the game's pane. | **Releases**, on the same window and kind |
 | **Wanted** | What have I marked as wanted? | A release or a game you marked.  Opens the pane. | A grid of everything on your Wanted list |
 | [**Missing from Your Games**](#missing-from-your-games) | Which of my games lacks something VPS lists or a source can supply? | The game, with "{count} on VPS" and "{count} from a source".  A **Take** button fills the empty slot from the source when one has a picture ready.  Opens the pane. | [Games](Games), on the games the kind counts |
@@ -112,7 +112,7 @@ Sorting, filtering, the columns menu and the row menus work as [Grids and Panels
 
 ## The All Games grid
 
-Two views come with **All Games**, picked with **View**.  A shelf's **See All** on **Home** opens a third, named for the shelf and already filtered.  **Save As…** in the columns menu keeps it.
+Two views come with **All Games**, picked with **View**.  A shelf's **See All** on **Home** opens a third, named for the shelf and already filtered.  **Save** beside the picker keeps it.
 
 | View | What it shows |
 |---|---|

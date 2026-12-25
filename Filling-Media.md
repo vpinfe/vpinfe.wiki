@@ -1,6 +1,6 @@
 # Filling Media
 
-A game looks bare until it has its pictures, videos and backglass, and you want every slot filled without doing it a file at a time.  You do it from [Games](Games) or [Media](Media) in the [Manager](The-Manager), VPinFE's library and settings pages.  VPinFE can download most of it from online sources, make some from files you already have, and record the rest from a table running.  [Media](Media) explains what each kind is and where it lives.
+A game looks bare until it has its pictures, videos and backglass, and you want every slot filled without doing it a file at a time.  You do it from [Games](Games) or [Media](Media) in the [Manager](The-Manager), VPinFE's library and settings pages.  VPinFE can download most of it from the sources listed on **Settings > Library > Media**, asking them in the order shown and taking each file from the first that has it, make some from files you already have, and record the rest from a table running.  [Media](Media) explains what each kind is and where it lives.
 
 Pick the route by how much you have to fill:
 
@@ -9,7 +9,7 @@ Pick the route by how much you have to fill:
 | Fill the gaps in many games at once, or in one game with several | [**Download Missing Media…**](#fill-many-games-or-one) | Games matched to the Virtual Pinball Spreadsheet, or a backglass file |
 | Fix one slot, because the automatic pick is wrong or you have your own file | [The source picker](#choose-one-yourself), opened by clicking the slot | Nothing |
 | Make videos and pictures that do not exist anywhere | [**Record Media…**](#record-it) | A device that can record, and FFmpeg, the free program VPinFE uses to record and convert video |
-| Have new games filled as they arrive | [Two settings](#fill-new-games-on-their-own) on **Settings > Library > Automatic** | The game matched |
+| Have new games filled as they arrive | [One setting](#fill-new-games-on-their-own) on **Settings > Library > Automatic** | The game matched |
 
 The routes mix freely.  Most people run **Download Missing Media…** once over the whole library, turn on the automatic setting, and use the source picker for the few pictures they dislike.
 
@@ -23,8 +23,7 @@ The dialog counts what it found before it does anything.  Its title names the so
 
 - "12 missing" is how many of the games have no file of that kind.
 - "9 available" is how many of those some source has something for.
-- "none missing" means every game already has one.
-- "none available" means some are missing but no source carries that kind for them.
+If no source has any of what is missing, a notice says "No source has any of the missing media" and the dialog does not open.  If a source has none of one kind, that kind shows 0 available.
 
 A kind with something available starts checked, unless you cleared it last time, since VPinFE remembers your answer for each kind in this browser.  A kind with nothing available cannot be checked.  The button at the foot shows the total of what is checked, and cannot be pressed while nothing is.
 
@@ -40,7 +39,7 @@ It runs as a job, a task VPinFE works through in the background.  The footer sho
 
 It fills one game at a time, so the time depends on your connection.  A few games take seconds.  A whole library of a few hundred takes a while, and the usual advice is to start it, leave the Manager open or closed as you like, and come back.  Closing VPinFE stops the run.  Whatever was downloaded stays, and asking again continues with what is still empty.
 
-If a source is away, the fill skips it, reports it, and fills what it can from the rest.  When it ends, the Manager says how many files arrived and how many failed, or that no media was found.  If some downloads failed, ask again later for the rest.  If the whole job failed, the reason is under the message.
+If a source is away, the fill skips it, reports it, and fills what it can from the rest.  When it ends, a notice says how many files arrived, such as "Downloaded 3 files", or how many could not be downloaded, or that no media was found.  If some downloads failed, ask again later for the rest.  If the whole job failed, the reason is under the message.
 
 From the Media page the dialog is shorter, a question with **Download Media**.  From Overview it asks about that one kind, and says how many of the games have something available.
 
@@ -48,16 +47,42 @@ From the Media page the dialog is shorter, a question with **Download Media**.  
 
 The Manager says why in a notice instead of opening the dialog:
 
-- No online sources are switched on, and no game has a backglass file.  Turn a source on under **Settings > Library > Discovery**, which [Library Settings](Settings-Library) covers, or make backglass pictures from backglass files.
+- No online sources are switched on, and no game has a backglass file.  Turn a source on under **Settings > Library > Media**, which [Library Settings](Settings-Library) covers, or make backglass pictures from backglass files.
 - No source has media of that kind for these games.  Sources are searched by the game's VPS match, so this almost always means the games are unmatched.
 - Nothing selected is missing, from the Media page, when the rows you chose all have files.
 - The check itself failed, and the reason is given.
 
 ## Fill new games on their own
 
-Turn on **Download Media for New Games** on **Settings > Library > Automatic**.  Each new game then gets what it is missing once it is matched, and a backglass picture made from its backglass file.  It never replaces a file, and a game already in the library still needs **Download Missing Media…**.
+Turn on **Get Media for New Games** on **Settings > Library > Automatic**.  Each new game then gets what it is missing once it is matched, from the sources in their order, and a backglass picture made from its backglass file.  It never replaces a file, and a game already in the library still needs **Download Missing Media…**.  [Library Settings](Settings-Library#automatic) covers it.
 
-**Update Downloaded Media**, on the same page, decides when VPinMediaDB, the online media library, may replace media VPinFE downloaded for you.  [Library Settings](Settings-Library#automatic) covers both.
+## Where media comes from
+
+The **Sources** block at the top of **Settings > Library > Media** lists every place VPinFE can get media.  All three below come with VPinFE.
+
+- VPinMediaDB supplies the community catalog's pictures and videos: backglasses, Score Views, playfields, wheels, cabinet art, flyers and more.  It is on from the first run and sends nothing about your games.  A game needs a VPS match, because the catalog files its art under the VPS ID, and a game without one shows no catalog files.  The catalog carries backglasses, Score Views and playfields at two sizes, and the Online tab offers both, largest first.  **Download Missing Media…** on its page under **System > Extensions** fills the games already in the library.
+- VPXMedia supplies wheels, logos, flyers, sounds and more.  It stays off until you enter a key: sign in on VPXMedia, choose API key at the top, and paste the key into Setup or into the **Key** field on its page, where **Get a Key** opens the site.  A key VPXMedia does not accept is not kept, and the line under the field says so.  Entering one turns the source on and puts it first, and **Clear** beside the field stops using VPXMedia until another key is entered.  A saved key that VPXMedia later turns away is asked about once, and a row under **Needs You** on [Overview](Overview) and on its page asks for a new one.  VPinFE never asks for your VPXMedia password.  A game needs a VPS match to have anything from it, and a game marked Private is never looked up.  **Download Missing Media…**, in the **Media** section of its page, fills the games already in the library.
+- **Media Folders** reads media you already keep in folders: a PinUP Popper media folder, a PinballX or PinballY media folder, a tables folder that has media beside each game, or a folder of files named for the game.  Add one with **Add a Folder** on its page.  Each folder's row says which kind VPinFE found and for how many games, and has **Change Folder…**, **Remove** and **Refresh**.  VPinFE reads a folder again each day and when you choose **Refresh**.  A folder that has gone shows **Folder Not Found** and offers nothing until it is back.  Your folders are never changed: the file you use is copied into the game, so it takes its space twice.  A file belongs to a game when its name is the game's folder name, or when its folder in a tables folder carries the game's VPS ID.  A file found only by another form of the game's name, such as its title, shows on a tab named for this device in Add and Replace as a **Name Match** and is never used unless you pick it.  Media Folders never flags a newer version of a file.  **Copy Missing Media…** on its page fills the games already in the library.  The first folder you add puts Media Folders first in the order, so a file you already have is used before one is fetched.
+
+Drag a source by its handle to move it, or use **Move Up** and **Move Down** in the menu on its row.  The switch turns a source off.  A source that cannot be used says why on its row: **Needs Setup**, **Needs a Key**, **Can't Reach**, **No folders yet** or **Folder Not Found**.  **Enter a Key** takes you to the place for a key, and **Open in Extensions** in the row's menu opens the source's own page.  When a source is not installed, **More Sources** shows it on the Extensions page.
+
+### Choosing on VPXMedia
+
+VPXMedia is the one source where you pick the files on its website.  **Choose on VPXMedia**, in the Media section of its page, opens the site.  VPXMedia needs a list of your tables to show you, so the first time, and whenever VPXMedia holds no list from you, a window titled Send your games to VPXMedia shows what the list holds and **Send** sends it: your library's name, each table's folder and file names and VPS ids, and each media file's name, size and fingerprint.  It sends no files and never a private game.  The window then closes and a notice says **Games sent**.  If sending fails, the window stays open and a notice gives the reason.  Once a list has been sent, every press of **Choose on VPXMedia** opens the site as it is, with no window.**Library Name** says what VPXMedia calls your library, and starts as the name of the device.  A game marked Private is never in the list.  A library of more than 5,000 tables, or a list over 5 MB, sends nothing and says so, and a table with more than 200 media files, or a folder name VPXMedia cannot take, is left out and named under **Not sent** in the job.
+
+Choose what you want on the site and press Send to cabinet there.  A sync then downloads your choices as one job, **Sync with VPXMedia** in [Jobs](Jobs).  When it ends, a notice says what happened, such as "2 added, 1 replaced", with **Undo** on it, and **Undo** beside **Last sync** puts the whole run back and says **Undone**.  A file you chose to replace is copied into [Backups](Backups) first, and a file that has changed or been filled since the list was made is left as it is, and the job says so.  Nothing is replaced that you did not choose and send.  **Sync Now** asks VPXMedia once whether you have sent your choices, and changes nothing if you have not.  **Sync Automatically** does the same **Hourly**, **Daily**, **Weekly** or **Monthly**, and a library has to have sent a list before a schedule can be chosen: picking one first shows the same window, and Cancel puts the choice back.  A sync that finds nothing is not listed in [Jobs](Jobs).  A key VPXMedia turns away stops the schedule until the key is replaced.
+
+Games added after the list was sent are not on VPXMedia.  While some wait, a line under **Choose on VPXMedia** reads **Add N New Games to VPXMedia**, and its help says that choices you have not finished on VPXMedia may be lost.  The button sends the list again with them and a notice says how many games were added.  It leaves **Last sync** and the schedule alone, and it never downloads or replaces a file.  If you have already pressed Send to cabinet on the site, the games are not added and a notice says **Games not added yet**, so run **Sync Now** first to download your choices and then add the games.
+
+### Newer versions and Undo
+
+VPinFE never replaces a file on its own.  When a source has a newer version of a file it placed, the game appears under **Updates for Your Games** on [Discovery](Discovery).  **Update** takes that game's newer files and **Update All** takes every game's.  If a source says nearly all its files changed at once, which is unusual, **Update All** asks first.
+
+A fill or an update is one job, and **Undo** on the finished job in [Jobs](Jobs) removes the files it added and puts back the files it replaced from [Backups](Backups).  A file that has changed since is left where it is.
+
+### Beside other tools
+
+VPinFE can share a folder with another tool that fills media, such as VPinOS's VPXMedia app, another frontend or your own copying.  It never replaces or removes a file another tool put there.  A file it placed that another tool then changed is left alone, and VPinFE stops calling it the source's.
 
 ## Choose one yourself
 
@@ -104,7 +129,7 @@ The tab opens on the files found for the game.  Under a heading naming the kind,
 
 Each row shows a picture, the source and the size, and a row from VPinMediaDB carries the file name it offers, so **New** has its extension.  Click one and **New** shows it, ready for the button at the foot.  A source that only gives you a page, with no file to take, shows a link to it and asks you to choose the file you saved.
 
-On a media slot the tab asks VPinMediaDB and every other source you switched on under **Settings > Library > Discovery**.  On any other slot, such as a table or a ROM, it asks only the sources an extension adds, and shows what each one offers, with a note or a link under it when the source has one.
+On a media slot the tab asks VPinMediaDB and every other source you switched on under **Settings > Library > Media**.  On any other slot, such as a table or a ROM, it asks only the sources an extension adds, and shows what each one offers, with a note or a link under it when the source has one.
 
 A game with no VPS ID has nothing to look up, and the tab says so, and suggests searching another game to take media from one that has one.  When no source is on, it says so, and when a source has nothing for the game, it names the source.
 
@@ -136,34 +161,32 @@ The title says what it is about: one game by name, several games, or the missing
 
 | Section | What it shows |
 |---|---|
-| **Media** | A check box for each kind, a screen at a time: **Playfield** and **Playfield Video**, then **Playfield FSS** and **Playfield FSS Video**, **Backglass** and **Backglass Video**, **Score View** and **Score View Video**, **Topper** and **Topper Video**, and **Table Audio**.  They start ticked as **What to Record** says.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
+| The kinds | A check box for each kind, a screen at a time, with a screen's picture and video side by side: **Playfield** and **Playfield Video**, then **Playfield Full Single Screen** and its video, **Backglass**, **Score View**, **Topper** and **Table Audio**.  They start ticked as **What to Record** says.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it, and where several kinds have the same reason it is said once above them.  **Table Audio** is left out where the recorder in use records no sound. |
 | **Existing Files** | What to do about files already there, below. |
-| A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces. |
+| A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces.  Nothing is said about replacing where nothing is replaced. |
 | **Estimate** | How long it will take, in minutes |
-| The settings | The Recording settings, for this recording only, below. |
+| **Recording** | Who records and for how long, such as "Visual Pinball, 30 seconds", with **Recording Settings** beside it.  Over many tables it says how many will be recorded from the screen where Visual Pinball cannot record them. |
 
-If a table is already running on the device, a notice says a table is running on this device and **Record** is gray.  When nothing would be recorded, the summary says so.
+If a table is already running on the device, a notice says a table is running on this device and **Record** is gray.  When nothing would be recorded, the summary says so.  **Record** says how many files it will make, such as **Record 6**.
 
 **Existing Files** has four choices:
 
 | Choice | What happens |
 |---|---|
-| **Fill Empty Slots** | Records only what is missing |
+| **Missing Only** | Records only what is missing |
 | **Choose After Recording** | Records everything checked, and you choose which to use |
 | **Replace All** | Records everything checked, and replaces what is there, kept in Backups first |
 | **Replace Downloaded Media** | Also replaces what VPinFE downloaded, and leaves your own files |
 
-Most people leave **Existing Files** on **Fill Empty Slots**.
+Most people leave **Existing Files** on **Missing Only**.
 
-The kinds you check are remembered in this browser.
+The kinds start as **What to Record** in the Recording settings says.  A tick you change here is for this recording only.
 
-When the choice would replace files, **Record** asks first.  The question lists what is replaced, and says each is copied into [Backups](Backups), then replaced when its recording is placed.  The button is **Record and Replace**.
-
-At the foot, **Save as Device Defaults** keeps the settings you changed here as the device's own.  It is gray until you change a setting.
+When the choice would replace files, **Record** asks first.  The question lists what is replaced and says the old files are kept in [Backups](Backups).  The button is **Record and Replace**.
 
 ### The recording settings
 
-The dialog carries the same settings as **Settings > Hardware > Recording**.  Changing one here changes it for this recording only, and a quiet line under a changed setting gives the device's own value.  The defaults suit most setups, and the page shows only the settings the recorder you chose uses.
+**Recording Settings**, beside **Recording**, opens the same settings as **Settings > Hardware > Recording** inside the dialog, and **Back to Record Media** returns to it with your ticks kept.  A change there is the device's own, saved as you make it, so nothing is saved from the dialog itself.  The defaults suit most setups, and the page shows only the settings the recorder you chose uses.
 
 **Record With** chooses who films the screens.
 
@@ -178,7 +201,7 @@ Where Visual Pinball cannot record a table, such as one a launcher other than Vi
 
 | Setting | What it does |
 |---|---|
-| **Sound** | Record the table's sound as a file of its own, with Screen Recording |
+| **Sound** | Record the table's sound as a file of its own, with Screen Recording.  Where this device cannot record sound, **Sound** and **Sound From** are switched off and a line under **Sound** says why |
 | **Sound From** | A sound source by name, otherwise this device's own sound |
 | **Save As** | What a Score View recording is saved as: **Score View**, **Full DMD** or **Real DMD**.  [Media](Media#the-kinds) describes each |
 | **Wait** | Seconds after the table has started before recording begins.  The default is 30 |

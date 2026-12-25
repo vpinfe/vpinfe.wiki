@@ -21,6 +21,7 @@ For a theme that says `min_vpinfe` `3.0`, VPinFE also does the jobs every theme 
 - Playing each game's sound.
 - Loading the media ahead of the wheel.
 - Dimming the screens while a game starts.
+- Drawing the wheel of collections that a tap of Back opens on the game wheel, and dimming the other screens while it is up.  A collection with no picture of its own is drawn by its name, so a wheel that drew a game's picture for a collection draws the name instead.
 - Filling the backglass and score screens, with no code at all.
 
 ## The folder
@@ -73,7 +74,7 @@ The manifest says what the theme is and what it needs.
 | `min_vpinfe` | The oldest VPinFE the theme runs on.  Say `3.0` and you get the current data format. |
 | `windows` | The windows the theme wants, controller first. |
 
-A theme needs `name`, `version`, `author`, `description`, `preview_image`, `type` and `windows`.  A manifest missing one, or with a `type` that is not one of the three, is refused.  The source then says **Not a theme** with the field named, so you see it on the Themes page when you **Add Theme**.
+A theme needs `name`, `version`, `author`, `description`, `preview_image`, `type` and `windows`.  A manifest missing one, or with a `type` that is not one of the three, is refused.  The source then says **Not a theme** with the field named, so you see it on the Themes page when you **Add Theme…**.
 
 `version` is how far along your theme is.  `min_vpinfe` is the oldest VPinFE that can run it, and the two move independently.  With `3.0` a theme gets its tables as an object with an `entries` list, one entry for each table with its game attached.  A theme that asks for a newer VPinFE than the one running is refused when someone tries to install it.
 
@@ -96,6 +97,7 @@ The full reference is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/mast
 | Answer the player's buttons | [Input Actions](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#input-actions) |
 | See what VPinFE does for you, and how to take any of it back | [What core does for you](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#what-core-does-for-you) |
 | Lay a screen out for how it is mounted and turned | [Playfield Geometry](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#playfield-geometry-mounting-rotation-and-cab-mode) |
+| Restyle VPinFE's own menus with one stylesheet | [Menu Look](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#menu-look) |
 | Let the player change something about your theme | [Configuration Schema](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#configuration-schema-optionsjson) |
 | Keep the wheel smooth | [Media And Transition Performance Tips](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#media-and-transition-performance-tips) and [Carousel Motion Guidance](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#carousel-motion-guidance) |
 | Look up a `vpin` method | [vpinfe-core.js](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#vpinfe-corejs) |
@@ -120,16 +122,16 @@ Check the theme with a library you do not know as well.  Try:
 Publishing is a repository of your own and a pointer to it.  You do not send anyone a zip.
 
 1. Put the theme's files at the root of a repository on GitHub or on a Forgejo server.  A theme inside a subfolder is not found.
-2. Make it findable.  Either ask for an entry in the official VPinFE Theme List, which is a pull request against the `vpinfe/themes` repository, or give people your repository's address to paste into **Add Theme** on the Themes page.  A theme does not have to be listed to be installed.
-3. To release, push to the branch your entry reads with a higher `version` and a `change_log` that says what changed.  A player sees **Update available** on the next check, or at once when they press **Check for updates**.
+2. Make it findable.  Either ask for an entry in the official VPinFE Theme List, which is a pull request against the `vpinfe/themes` repository, or give people your repository's address to paste into **Add Theme…** on the Themes page.  A theme does not have to be listed to be installed.
+3. To release, push to the branch your entry reads with a higher `version` and a `change_log` that says what changed.  A player sees **Update available** on the next check, or at once when they press **Check for Updates**.
 
 Test the whole path before you announce it, from a second install or after you remove your own copy.  That is every step a stranger takes:
 
-1. Add the repository with **Add Theme**.
+1. Add the repository with **Add Theme…**.
 2. **Install** it, then **Make Active**.
 3. Restart VPinFE.
 4. Raise the version and push.
-5. Press **Check for updates**, then **Update**.
+5. Press **Check for Updates**, then **Update**.
 
 ## Where to look next
 
